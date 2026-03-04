@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hospital Appointment Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>City Care Hospital</h1>
+        <p>Book Your Appointment Online</p>
+    </header>
+
+    <div class="container">
+        <h2>Appointment Form</h2>
+
+        <form>
+            <label>Full Name:</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email:</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Phone Number:</label>
+            <input type="tel" placeholder="Enter phone number" required>
+
+            <label>Select Department:</label>
+            <select required>
+                <option value="">--Select--</option>
+                <option>Cardiology</option>
+                <option>Orthopedics</option>
+                <option>Pediatrics</option>
+                <option>Neurology</option>
+                <option>General Medicine</option>
+            </select>
+
+            <label>Select Date:</label>
+            <input type="date" required>
+
+            <label>Select Time:</label>
+            <input type="time" required>
+
+            <button type="submit">Book Appointment</button>
+        </form>
+    </div>
+
+    <footer>
+        <p>© 2026 City Care Hospital | All Rights Reserved</p>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
